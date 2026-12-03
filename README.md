@@ -8,10 +8,10 @@ https://lovable.dev/projects/31486b48-50d3-47ce-8582-65f8bcfbcb37
 2. No the app never gave me a different answer from my python.
 3. The AI added an icon and decorated it with Ghana flag. It also added a reset button and visual status badges. It was not wrong but a bit unnecessary although it improves the quality of the user interface.
 4. University students or daily commuters, especially around campus routes where riders check peak. The discount rule would have to be confirmed and actual trotro pricing rules would have to be used since the price changes with the route and traffic.
-| Test | Distance (km) | Peak Time | Student | Fare (GH₵) |
-1      |       3       |    Yes    |    No   |     17.50  |    
-2      |       7       |    No     |    Yes  |     5.83.  |
-3      |     23        |    Yes    |     No  |     67.50. |
-4      |      2        |    No     |    Yes  |     1.67.  |
-5      |     5         |    Yes    |    No   |     22.50. |
-
+| Test | Distance (km) | Peak Time | Student | Expected Output (GH₵) |
+|------|---------------|-----------|---------|----------------------|
+| 1    | 3             | Yes        | No      | 17.50               |
+| 2    | 7             | No        | Yes     | 5.83                 |
+| 3    | 23            | Yes       | No      | 67.50                |
+| 4    | 2             | No        | Yes     | 1.67                 |
+| 5    | 5             | Yes       | No      | 22.50                |
